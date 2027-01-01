@@ -1,0 +1,58 @@
+[
+  {
+    "work": "河湾早班车",
+    "file": "riverbend-morning-bus.txt",
+    "sha256": "f9b1f943f2c2e1e9b6208f9192a279bb4ac10e6cbcb6d7b77c2fa2e007d4bab4",
+    "bytes": 896586,
+    "han": 269681
+  },
+  {
+    "work": "河湾早班车",
+    "file": "riverbend-morning-bus.epub",
+    "sha256": "9cb0ece40102ad31949d6232f4f78248c972a76bc97089f13cc62959ead380d3",
+    "bytes": 477077,
+    "han": 269681
+  },
+  {
+    "work": "冷库以南",
+    "file": "south-of-the-cold-store.txt",
+    "sha256": "48981385c1c1ac7906c4fe7297e45e7ff29295fc87a4a5756171c4e7e8e0083a",
+    "bytes": 990022,
+    "han": 294982
+  },
+  {
+    "work": "冷库以南",
+    "file": "south-of-the-cold-store.epub",
+    "sha256": "a1805ba21a75708755d8cd0c98a3808b9ecb684001d97a3714d26a8daea48f0d",
+    "bytes": 518631,
+    "han": 294982
+  },
+  {
+    "work": "无名渡口",
+    "file": "nameless-ferry.txt",
+    "sha256": "45adcfd2057885d95761e36caa68f57bc4c595ac33c004f1622fb37ae603372e",
+    "bytes": 638903,
+    "han": 195343
+  },
+  {
+    "work": "无名渡口",
+    "file": "nameless-ferry.epub",
+    "sha256": "43e1c13c3d7926dcab65b15f1f3e772be1a83e208130adc1114dd3dfbae43d06",
+    "bytes": 339887,
+    "han": 195343
+  },
+  {
+    "work": "回信以前：在光路上（第一部）",
+    "file": "before-the-reply-part-1.txt",
+    "sha256": "550f9a58b0fc16ccb00ec6a571112a4c125ad480ae3da10b8659f0bd09e5249d",
+    "bytes": 913988,
+    "han": 281925
+  },
+  {
+    "work": "回信以前：在光路上（第一部）",
+    "file": "before-the-reply-part-1.epub",
+    "sha256": "b97d2233256c66ecaea60b561572d186b50741579496657326dc99626940b600",
+    "bytes": 502378,
+    "han": 281925
+  }
+]
