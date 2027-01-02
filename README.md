@@ -10,6 +10,7 @@
 | 《冷库以南》 | 文学长篇 | 294,982 | [TXT](south-of-the-cold-store.txt) · [EPUB](south-of-the-cold-store.epub) |
 | 《无名渡口》 | 年代悬疑长篇 | 195,343 | [TXT](nameless-ferry.txt) · [EPUB](nameless-ferry.epub) |
 | 《回信以前：在光路上》 | 科幻长篇（第一部，完整第一部） | 281,925 | [TXT](before-the-reply-part-1.txt) · [EPUB](before-the-reply-part-1.epub) |
+| 《灰日之后》 | 末日现实主义长篇（七卷98章） | 576,649 | [TXT](after-the-gray-sun.txt) · [EPUB](after-the-gray-sun.epub) |
 
 ## 许可与署名
 

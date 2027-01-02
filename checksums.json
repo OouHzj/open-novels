@@ -54,5 +54,19 @@
     "sha256": "b97d2233256c66ecaea60b561572d186b50741579496657326dc99626940b600",
     "bytes": 502378,
     "han": 281925
+  },
+  {
+    "work": "灰日之后",
+    "file": "after-the-gray-sun.txt",
+    "sha256": "31eb6a63ab52af5e87d4fb93f8749d2ac46ed564563c0c89e16aeeb6ca315f9f",
+    "bytes": 1920481,
+    "han": 576649
+  },
+  {
+    "work": "灰日之后",
+    "file": "after-the-gray-sun.epub",
+    "sha256": "5b707558ad76e1c005049061681641dfb354b3fe9c0b2e75a308d54ee77b7720",
+    "bytes": 962146,
+    "han": 576649
   }
 ]
